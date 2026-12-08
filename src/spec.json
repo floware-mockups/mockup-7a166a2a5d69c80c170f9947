@@ -1,0 +1,271 @@
+{
+  "title": "Gestione delle richieste allo sportello",
+  "description": "Servizio per consultare le richieste inviate e seguirne lo stato fino alla scadenza.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste-sportello",
+      "title": "Richieste allo sportello",
+      "description": "Elenco delle pratiche con dati essenziali, stato e scadenza.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "6"
+        },
+        {
+          "label": "In verifica",
+          "value": "3"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        },
+        {
+          "label": "In scadenza",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data invio",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Permesso per insegna",
+          "03/06/2025",
+          "17/06/2025",
+          "In verifica"
+        ],
+        [
+          "SP-2042",
+          "Occupazione temporanea",
+          "04/06/2025",
+          "18/06/2025",
+          "Da integrare"
+        ],
+        [
+          "SP-2043",
+          "Accesso agli atti",
+          "05/06/2025",
+          "19/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2044",
+          "Autorizzazione mercato",
+          "06/06/2025",
+          "20/06/2025",
+          "In verifica"
+        ],
+        [
+          "SP-2045",
+          "Permesso per insegna",
+          "07/06/2025",
+          "21/06/2025",
+          "Da integrare"
+        ],
+        [
+          "SP-2046",
+          "Occupazione temporanea",
+          "08/06/2025",
+          "22/06/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2047",
+          "Accesso agli atti",
+          "09/06/2025",
+          "23/06/2025",
+          "In verifica"
+        ],
+        [
+          "SP-2048",
+          "Autorizzazione mercato",
+          "10/06/2025",
+          "24/06/2025",
+          "Ricevuta"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data invio",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-in-verifica",
+      "title": "Richieste in verifica",
+      "description": "Pratiche assegnate agli uffici per il controllo dei requisiti e della documentazione.",
+      "metrics": [
+        {
+          "label": "In verifica",
+          "value": "3"
+        },
+        {
+          "label": "Verifiche completate",
+          "value": "2"
+        },
+        {
+          "label": "Scadenza entro 7 giorni",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio incaricato",
+        "Data invio",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-2041",
+          "Permesso per insegna",
+          "Ufficio Vela",
+          "03/06/2025",
+          "17/06/2025"
+        ],
+        [
+          "SP-2044",
+          "Autorizzazione mercato",
+          "Sportello Nubi",
+          "06/06/2025",
+          "20/06/2025"
+        ],
+        [
+          "SP-2047",
+          "Accesso agli atti",
+          "Ufficio Lumo",
+          "09/06/2025",
+          "23/06/2025"
+        ],
+        [
+          "SP-2038",
+          "Occupazione temporanea",
+          "Sportello Nubi",
+          "28/05/2025",
+          "11/06/2025"
+        ],
+        [
+          "SP-2039",
+          "Permesso per insegna",
+          "Ufficio Vela",
+          "30/05/2025",
+          "13/06/2025"
+        ],
+        [
+          "SP-2040",
+          "Accesso agli atti",
+          "Ufficio Lumo",
+          "01/06/2025",
+          "15/06/2025"
+        ],
+        [
+          "SP-2049",
+          "Autorizzazione mercato",
+          "Sportello Nubi",
+          "11/06/2025",
+          "25/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio incaricato",
+        "Data invio",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze delle pratiche",
+      "description": "Richieste con termine imminente o da programmare per il completamento dell'istruttoria.",
+      "metrics": [
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze entro 14 giorni",
+          "value": "6"
+        },
+        {
+          "label": "Termini superati",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Giorni residui",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2038",
+          "Occupazione temporanea",
+          "11/06/2025",
+          "0",
+          "In verifica"
+        ],
+        [
+          "SP-2039",
+          "Permesso per insegna",
+          "13/06/2025",
+          "2",
+          "In verifica"
+        ],
+        [
+          "SP-2040",
+          "Accesso agli atti",
+          "15/06/2025",
+          "4",
+          "In verifica"
+        ],
+        [
+          "SP-2041",
+          "Permesso per insegna",
+          "17/06/2025",
+          "6",
+          "In verifica"
+        ],
+        [
+          "SP-2042",
+          "Occupazione temporanea",
+          "18/06/2025",
+          "7",
+          "Da integrare"
+        ],
+        [
+          "SP-2043",
+          "Accesso agli atti",
+          "19/06/2025",
+          "8",
+          "Ricevuta"
+        ],
+        [
+          "SP-2044",
+          "Autorizzazione mercato",
+          "20/06/2025",
+          "9",
+          "In verifica"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Scadenza",
+        "Giorni residui",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
